@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Data Barber — Barbiere a Rivara (TO)</title>
+<meta name="description" content="Data Barber, barbiere per uomo a Rivara (TO). Taglio, barba, piega e colore. Via Busano 32, Rivara. Tel 345 331 6742.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a href="#contatti" class="skip-link">Vai ai contatti</a>
+
+  <!-- HEADER -->
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a href="#top" class="logo">Data<span>Barber</span></a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Apri menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="nav">
+        <a href="#servizi">Servizi</a>
+        <a href="#prezzi">Listino</a>
+        <a href="#orari">Orari</a>
+        <a href="#dove">Dove siamo</a>
+        <a href="#contatti" class="nav__cta">Prenota</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <p class="eyebrow">Barbiere per uomo · Rivara (TO)</p>
+        <h1 class="hero__title">Taglio preciso.<br>Stile vero.</h1>
+        <p class="hero__sub">Da Data Barber il taglio si studia, non si improvvisa. Barba, capelli e colore, fatti come si deve, a due passi da casa.</p>
+        <div class="hero__actions">
+          <a href="tel:+393453316742" class="btn btn--primary">Chiama ora — 345 331 6742</a>
+          <a href="#prezzi" class="btn btn--ghost">Vedi il listino</a>
+        </div>
+      </div>
+      <div class="hero__media">
+        <img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?q=80&w=1200&auto=format&fit=crop" alt="Taglio di capelli uomo in corso da Data Barber" loading="eager">
+      </div>
+    </section>
+
+    <!-- MARQUEE STRIP -->
+    <div class="marquee">
+      <div class="marquee__track">
+        <span>FADE</span><span>BARBA</span><span>PIEGA</span><span>COLORE</span><span>LAVAGGIO</span>
+        <span>FADE</span><span>BARBA</span><span>PIEGA</span><span>COLORE</span><span>LAVAGGIO</span>
+      </div>
+    </div>
+
+    <!-- SERVIZI -->
+    <section class="section" id="servizi">
+      <div class="container">
+        <p class="eyebrow">Cosa facciamo</p>
+        <h2 class="section__title">Ogni servizio, fatto bene</h2>
+
+        <div class="services">
+          <article class="service-card">
+            <div class="service-card__img">
+              <img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?q=80&w=800&auto=format&fit=crop" alt="Taglio capelli uomo moderno" loading="lazy">
+            </div>
+            <h3>Taglio capelli</h3>
+            <p>Dal classico al fade, su misura per la forma del tuo viso e il tuo stile.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__img">
+              <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?q=80&w=800&auto=format&fit=crop" alt="Rasatura e rifinitura barba" loading="lazy">
+            </div>
+            <h3>Barba</h3>
+            <p>Rifinitura o rasatura completa, contorni netti e prodotti specifici per la pelle.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__img">
+              <img src="https://images.unsplash.com/photo-1635273051839-003bf06a8751?q=80&w=800&auto=format&fit=crop" alt="Piega capelli uomo" loading="lazy">
+            </div>
+            <h3>Piega</h3>
+            <p>Styling finale che tiene tutto il giorno, pensato per il taglio che hai scelto.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__img">
+              <img src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?q=80&w=800&auto=format&fit=crop" alt="Colore e schiariture capelli uomo" loading="lazy">
+            </div>
+            <h3>Colore</h3>
+            <p>Coperture, schiariture o colore pieno, valutati insieme prima di iniziare.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PREZZI - LISTINO STYLE -->
+    <section class="section section--dark" id="prezzi">
+      <div class="container">
+        <p class="eyebrow eyebrow--light">Listino</p>
+        <h2 class="section__title section__title--light">Quanto costa</h2>
+        <p class="section__sub">Prezzi chiari, senza sorprese alla cassa.</p>
+
+        <ul class="price-list">
+          <li class="price-row">
+            <span class="price-row__name">Taglio capelli</span>
+            <span class="price-row__dots" aria-hidden="true"></span>
+            <span class="price-row__value">18&nbsp;€</span>
+          </li>
+          <li class="price-row">
+            <span class="price-row__name">Barba</span>
+            <span class="price-row__dots" aria-hidden="true"></span>
+            <span class="price-row__value">12&nbsp;€</span>
+          </li>
+          <li class="price-row price-row--highlight">
+            <span class="price-row__name">Taglio + Barba</span>
+            <span class="price-row__dots" aria-hidden="true"></span>
+            <span class="price-row__value">27&nbsp;€</span>
+          </li>
+          <li class="price-row">
+            <span class="price-row__name">Lavaggio + Piega</span>
+            <span class="price-row__dots" aria-hidden="true"></span>
+            <span class="price-row__value">10&nbsp;€</span>
+          </li>
+          <li class="price-row">
+            <span class="price-row__name">Colore</span>
+            <span class="price-row__dots" aria-hidden="true"></span>
+            <span class="price-row__value">da 25&nbsp;€</span>
+          </li>
+          <li class="price-row">
+            <span class="price-row__name">Taglio bambino</span>
+            <span class="price-row__dots" aria-hidden="true"></span>
+            <span class="price-row__value">14&nbsp;€</span>
+          </li>
+        </ul>
+        <p class="price-note">* Prezzi indicativi, da confermare in negozio in base al servizio richiesto.</p>
+      </div>
+    </section>
+
+    <!-- ORARI -->
+    <section class="section" id="orari">
+      <div class="container orari__grid">
+        <div>
+          <p class="eyebrow">Quando trovarci</p>
+          <h2 class="section__title">Orari di apertura</h2>
+          <p class="section__sub">Passa quando vuoi negli orari di apertura, oppure chiama per essere sicuro di trovare posto.</p>
+          <a href="tel:+393453316742" class="btn btn--primary">345 331 6742</a>
+        </div>
+
+        <table class="hours-table">
+          <tbody>
+            <tr>
+              <th>Mar – Ven</th>
+              <td>9:00 – 12:15</td>
+              <td>14:00 – 19:00</td>
+            </tr>
+            <tr>
+              <th>Sabato</th>
+              <td>9:00 – 12:15</td>
+              <td>14:00 – 18:30</td>
+            </tr>
+            <tr class="hours-table__off">
+              <th>Lun / Dom</th>
+              <td colspan="2">Chiuso</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- DOVE SIAMO -->
+    <section class="section section--muted" id="dove">
+      <div class="container dove__grid">
+        <div>
+          <p class="eyebrow">Dove siamo</p>
+          <h2 class="section__title">Via Busano 32<br>Rivara (TO)</h2>
+          <p class="section__sub">Nel cuore di Rivara, facile da raggiungere e da parcheggiare.</p>
+          <a href="https://www.google.com/maps/@45.33014123450006,7.637235104868137,18z" target="_blank" rel="noopener" class="btn btn--ghost">Apri in Google Maps</a>
+        </div>
+        <div class="map-frame">
+          <iframe
+            title="Mappa Data Barber, Via Busano 32, Rivara"
+            src="https://www.google.com/maps?q=45.33014123450006,7.637235104868137&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATTI / CTA FINALE -->
+    <section class="cta-final" id="contatti">
+      <div class="container cta-final__inner">
+        <h2>Prenota il tuo taglio</h2>
+        <p>Una chiamata e ti troviamo posto. Niente app, niente complicazioni.</p>
+        <a href="tel:+393453316742" class="btn btn--primary btn--lg">📞 345 331 6742</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#top" class="logo logo--footer">Data<span>Barber</span></a>
+      <p>Via Busano 32, 10080 Rivara (TO) · 345 331 6742</p>
+      <p class="footer__copy">© <span id="year"></span> Data Barber. Tutti i diritti riservati.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
